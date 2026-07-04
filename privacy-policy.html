@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>MediFlow Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #0c1220;
+        --bg-soft: #121a2b;
+        --card: rgba(18, 26, 43, 0.88);
+        --card-border: rgba(148, 163, 184, 0.18);
+        --text: #f4f7fb;
+        --muted: #a7b4c8;
+        --accent: #4ea8ff;
+        --accent-2: #7c4dff;
+        --success: #28c76f;
+        --warning: #f5a524;
+        --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+        --radius: 24px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(78, 168, 255, 0.22), transparent 28%),
+          radial-gradient(circle at top right, rgba(124, 77, 255, 0.18), transparent 24%),
+          linear-gradient(180deg, #08111f 0%, #0c1220 45%, #09111d 100%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .shell {
+        width: min(1100px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 32px 0 64px;
+      }
+
+      .hero {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid var(--card-border);
+        border-radius: calc(var(--radius) + 8px);
+        background: linear-gradient(135deg, rgba(18, 26, 43, 0.95), rgba(10, 16, 30, 0.92));
+        box-shadow: var(--shadow);
+        padding: 32px;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: auto -120px -120px auto;
+        width: 260px;
+        height: 260px;
+        background: radial-gradient(circle, rgba(78, 168, 255, 0.22), transparent 68%);
+        pointer-events: none;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 8px 14px;
+        border-radius: 999px;
+        background: rgba(78, 168, 255, 0.12);
+        color: #dcedff;
+        font-size: 0.88rem;
+        letter-spacing: 0.02em;
+        border: 1px solid rgba(78, 168, 255, 0.22);
+      }
+
+      .eyebrow-dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--success);
+        box-shadow: 0 0 0 4px rgba(40, 199, 111, 0.15);
+      }
+
+      h1 {
+        margin: 18px 0 10px;
+        font-size: clamp(2.2rem, 5vw, 4rem);
+        line-height: 1.05;
+        letter-spacing: -0.04em;
+      }
+
+      .hero p {
+        max-width: 70ch;
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 22px;
+      }
+
+      .pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        color: var(--text);
+        font-size: 0.95rem;
+      }
+
+      .content {
+        margin-top: 24px;
+        display: grid;
+        grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+        gap: 24px;
+      }
+
+      nav {
+        position: sticky;
+        top: 20px;
+        align-self: start;
+        border: 1px solid var(--card-border);
+        background: rgba(18, 26, 43, 0.72);
+        backdrop-filter: blur(16px);
+        border-radius: var(--radius);
+        padding: 18px;
+        box-shadow: var(--shadow);
+      }
+
+      nav h2 {
+        margin: 0 0 12px;
+        font-size: 1rem;
+        color: #dce8f7;
+      }
+
+      nav a {
+        display: block;
+        padding: 10px 12px;
+        border-radius: 14px;
+        color: var(--muted);
+        text-decoration: none;
+        transition: 0.2s ease;
+      }
+
+      nav a:hover {
+        color: var(--text);
+        background: rgba(255, 255, 255, 0.05);
+      }
+
+      main {
+        display: grid;
+        gap: 18px;
+      }
+
+      section {
+        border: 1px solid var(--card-border);
+        background: var(--card);
+        backdrop-filter: blur(16px);
+        border-radius: var(--radius);
+        padding: 24px;
+        box-shadow: var(--shadow);
+      }
+
+      section h2 {
+        margin: 0 0 12px;
+        font-size: 1.35rem;
+        letter-spacing: -0.02em;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      li {
+        margin: 8px 0;
+      }
+
+      .callout {
+        border-left: 4px solid var(--accent);
+        background: rgba(78, 168, 255, 0.08);
+        padding: 16px 18px;
+        border-radius: 16px;
+        color: #dcedff;
+      }
+
+      .contact {
+        display: grid;
+        gap: 10px;
+      }
+
+      .contact a {
+        color: #cfe6ff;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .contact a:hover {
+        text-decoration: underline;
+      }
+
+      footer {
+        margin-top: 18px;
+        color: var(--muted);
+        font-size: 0.95rem;
+        text-align: center;
+      }
+
+      @media (max-width: 900px) {
+        .content {
+          grid-template-columns: 1fr;
+        }
+
+        nav {
+          position: static;
+        }
+      }
+
+      @media (max-width: 640px) {
+        .shell {
+          width: min(100% - 20px, 1100px);
+          padding: 16px 0 36px;
+        }
+
+        .hero,
+        section,
+        nav {
+          border-radius: 20px;
+        }
+
+        .hero {
+          padding: 24px;
+        }
+
+        section {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="hero">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> Privacy Policy</span>
+        <h1>MediFlow Privacy Policy</h1>
+        <p>
+          MediFlow is designed to help you manage medicines, hydration reminders, and related
+          personal health routines. This page explains how information is handled when you use the app.
+        </p>
+        <div class="meta">
+          <span class="pill">Effective date: July 4, 2026</span>
+          <span class="pill">Local-first app</span>
+          <span class="pill">AdMob ads</span>
+          <span class="pill">No account required</span>
+        </div>
+      </header>
+
+      <div class="content">
+        <nav aria-label="Privacy policy sections">
+          <h2>Sections</h2>
+          <a href="#information-we-collect">1. Information We Collect</a>
+          <a href="#how-we-use">2. How Information Is Used</a>
+          <a href="#local-storage">3. Local Storage</a>
+          <a href="#notifications">4. Notifications</a>
+          <a href="#advertising">5. Advertising</a>
+          <a href="#permissions">6. Permissions</a>
+          <a href="#sharing">7. Data Sharing</a>
+          <a href="#retention">8. Data Retention</a>
+          <a href="#children">9. Children’s Privacy</a>
+          <a href="#security">10. Security</a>
+          <a href="#changes">11. Changes to This Policy</a>
+          <a href="#contact">12. Contact Us</a>
+        </nav>
+
+        <main>
+          <section id="information-we-collect">
+            <h2>1. Information We Collect</h2>
+            <p>
+              MediFlow is designed to work primarily on your device and does not require account creation.
+            </p>
+            <p>The app may store the following information locally on your device:</p>
+            <ul>
+              <li>Medicine names, doses, schedules, notes, and reminder settings</li>
+              <li>Water intake goals and water log entries</li>
+              <li>App preferences, such as theme, notification settings, and lock settings</li>
+              <li>Local backup or export data that you choose to create</li>
+            </ul>
+            <p>
+              The app does not intentionally collect health data on our servers because the app does not
+              use a backend account system.
+            </p>
+          </section>
+
+          <section id="how-we-use">
+            <h2>2. How Information Is Used</h2>
+            <p>Information stored in the app is used to:</p>
+            <ul>
+              <li>Show your medicine and water reminders</li>
+              <li>Track your entries and logs</li>
+              <li>Generate local reports, exports, and backups</li>
+              <li>Save your preferences and app settings</li>
+              <li>Support app functionality such as notifications and widget actions</li>
+            </ul>
+          </section>
+
+          <section id="local-storage">
+            <h2>3. Local Storage</h2>
+            <p>
+              Your data is stored locally on your device using device storage. If you clear the app data,
+              uninstall the app, or delete local backups, the stored information may be removed and may not
+              be recoverable.
+            </p>
+          </section>
+
+          <section id="notifications">
+            <h2>4. Notifications</h2>
+            <p>
+              MediFlow can schedule local notifications to remind you about medicines and hydration.
+              These reminders are processed on your device and are not used to create a user account or
+              cloud profile.
+            </p>
+          </section>
+
+          <section id="advertising">
+            <h2>5. Advertising</h2>
+            <p>MediFlow uses Google AdMob to display ads.</p>
+            <p>
+              Google and its partners may collect and process certain information for ad delivery,
+              measurement, analytics, fraud prevention, and personalization depending on your device
+              settings and consent requirements. This may include device identifiers, IP address, ad
+              interaction data, and approximate location derived from IP address or device settings.
+            </p>
+            <div class="callout">
+              For more information, review Google’s privacy information and ad policies.
+            </div>
+          </section>
+
+          <section id="permissions">
+            <h2>6. Permissions</h2>
+            <p>MediFlow may request the following permissions:</p>
+            <ul>
+              <li>Notification permission, to send reminder alerts</li>
+              <li>Vibration permission, to support reminder alerts</li>
+            </ul>
+            <p>
+              The app does not require your contacts, microphone, camera, or precise location to function.
+            </p>
+          </section>
+
+          <section id="sharing">
+            <h2>7. Data Sharing</h2>
+            <p>We do not sell your personal information.</p>
+            <p>
+              We do not intentionally share your locally stored reminder data with third parties except:
+            </p>
+            <ul>
+              <li>When required by law</li>
+              <li>When needed to provide advertising services through Google AdMob</li>
+              <li>When you choose to share or export data yourself, such as a PDF or CSV report</li>
+            </ul>
+          </section>
+
+          <section id="retention">
+            <h2>8. Data Retention</h2>
+            <p>
+              Because the app stores information locally, retention depends on how long you keep the app
+              installed and whether you keep device storage, exports, or backups. You can remove your data
+              by deleting entries, clearing app storage, uninstalling the app, or deleting exported files.
+            </p>
+          </section>
+
+          <section id="children">
+            <h2>9. Children’s Privacy</h2>
+            <p>
+              MediFlow is not directed to children under 13, and we do not knowingly collect personal
+              information from children under 13.
+            </p>
+          </section>
+
+          <section id="security">
+            <h2>10. Security</h2>
+            <p>
+              We use reasonable technical and organizational measures designed to protect the app’s local
+              data, but no method of storage or transmission is completely secure.
+            </p>
+          </section>
+
+          <section id="changes">
+            <h2>11. Changes to This Policy</h2>
+            <p>
+              We may update this Privacy Policy from time to time. If we make material changes, we will
+              update the effective date above.
+            </p>
+          </section>
+
+          <section id="contact">
+            <h2>12. Contact Us</h2>
+            <div class="contact">
+              <p>If you have questions about this Privacy Policy, contact us at:</p>
+              <a href="mailto:rishvdholu22@gmail.com">rishvdholu22@gmail.com</a>
+            </div>
+         
+          </section>
+        </main>
+      </div>
+
+      <footer>
+        MediFlow Privacy Policy
+      </footer>
+    </div>
+  </body>
+</html>
